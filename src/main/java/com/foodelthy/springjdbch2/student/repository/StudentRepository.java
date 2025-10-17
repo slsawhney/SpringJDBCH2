@@ -46,7 +46,7 @@ public class StudentRepository {
         };
 
         return jdbcTemplate.query("select * from student", rowMapper);
-        
+
         */
 
         // Using Lambda Expression
